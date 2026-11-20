@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdiscopeCore",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.5.0/Adiscope.zip",
-            checksum: "6d1f0353e249251226b5e60cba290d22b99c257d1f1f6b9597900f6c5d2efecc"
+            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/Adiscope.zip",
+            checksum: "aecb19f79bd7f5e2180928e741dec2c482ee316218473dd16aadd97a69ab71fe"
         ),
     ]
 )
