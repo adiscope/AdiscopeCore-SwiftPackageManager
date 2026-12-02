@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeCore",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeCore",
@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdiscopeCore",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/Adiscope.zip",
-            checksum: "aecb19f79bd7f5e2180928e741dec2c482ee316218473dd16aadd97a69ab71fe"
+            url: "https://github.com/adiscope/AdiscopeCore-SwiftPackageManager/releases/download/5.7.0-rc.1/Adiscope.xcframework.zip",
+            checksum: "9a4fe0df83f05cb972f8275fd6d494688eba9a249dd9099a0976802a77df8dab"
         ),
     ]
 )
